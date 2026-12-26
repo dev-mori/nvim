@@ -30,6 +30,10 @@ sudo apt-get install ripgrep
 ```
 https://github.com/BurntSushi/ripgrep?tab=readme-ov-file#installation
 
+```brew
+brew install ripgrep
+```
+
 ## copilot and mason require 'node'
 ```
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
